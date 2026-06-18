@@ -1,0 +1,10 @@
+# Windows 11 OOBE Network Requirement Bypass
+
+## Description
+During the Windows 11 Out-of-Box Experience (OOBE) setup, Microsoft forces users to connect to the internet and sign in with a Microsoft Account. This registry modification bypasses that requirement, allowing the creation of a local offline user account.
+
+## Command
+Run the following command in an elevated Command Prompt (`cmd`) during the setup phase:
+
+```cmd
+reg add "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\OOBE" /v BypassNRO /t REG_DWORD /d 1 /f
